@@ -1,7 +1,7 @@
 {
   "schema": "dareflip-app-review-information-response/v1",
   "preparedDate": "2026-12-01",
-  "status": "draft-awaiting-physical-device-recording",
+  "status": "text-prepared-with-video-and-disclosed-os-gap",
   "appleEvidence": {
     "source": "Two publisher-supplied App Store Connect screenshots, including the full review message",
     "listingVersion": "1.0",
@@ -26,30 +26,67 @@
     "followupReplyToModelAndUpdateQuestion": "27.2.1",
     "secondValueInstalledOrAvailable": "unconfirmed",
     "deviceModel": null,
-    "confirmedInstalledOs": null
+    "confirmedInstalledOs": "18.7.8",
+    "installedOsSource": "Publisher repeated 18.7.8 in response to the installed-version question",
+    "softwareUpdateAvailable": true,
+    "publisherView": "Publisher states the existing OS should suffice; this is not evidence of an Apple exception."
   },
   "physicalVideo": {
-    "provided": false,
+    "provided": true,
     "url": null,
     "physicalCaptureVerified": false,
-    "buildVerified": false,
+    "buildVerified": true,
     "deviceModel": null,
-    "installedOs": null,
-    "latestOsVerified": false
+    "installedOs": "18.7.8",
+    "latestOsVerified": false,
+    "fileName": "ScreenRecording_12-01-2026 16-59-54_1.mov",
+    "bytes": 12560865,
+    "sha256": "299a59dbc16ebef04f5132bb0d9219f743f87072f08f44a03fb0677ae512221d",
+    "durationSeconds": 86.748333,
+    "width": 296,
+    "height": 640,
+    "codec": "H.264",
+    "container": "MOV",
+    "captureEvidence": "Publisher-uploaded recording; ReplayKitRecording metadata, iPhone Control Center, App Library and TestFlight are visible. No independent hardware access.",
+    "screenRecordingEvidenceReviewed": true,
+    "buildEvidence": "TestFlight list shows DareFlip 0.1.0 (4) before launch",
+    "installedOsEvidence": "Publisher report; not visible in recording metadata/frames",
+    "softwareUpdateAvailable": true,
+    "latestOsRequirementMet": false,
+    "appleAttachmentUploadedByAgent": false,
+    "videoEditedByAgent": false,
+    "fullDecodePassed": true,
+    "visualReviewMethod": "First frame, 2-second sampled contact sheets, and extra 0.5-second samples around the share-button interval; no audio-transcription or haptic test."
   },
   "physicalQa": {
     "build4Verified": false,
     "iPhoneVerified": false,
-    "iPadVerified": false
+    "iPadVerified": false,
+    "recordedCoreFlowReviewed": true,
+    "observed": [
+      "TestFlight 0.1.0 (4) and launch",
+      "Party Truth/Dare and player/card transitions",
+      "Flirty 18+ setup and separate confirmations",
+      "Skipping, pause/resume and favoriting",
+      "Saved card, Packs/Afterglow offer, Settings"
+    ],
+    "notDemonstrated": [
+      "Rewarded ad or bonus unlock",
+      "Native share sheet",
+      "Cold-start restore",
+      "Offline device test",
+      "Physical iPad"
+    ],
+    "fullDeviceMatrixVerified": false,
+    "visibleCrashInSampledFlow": false
   },
   "requiredBeforeCopy": [
-    "Replace PHYSICAL_DEVICE_VIDEO_URL with the real playable link",
-    "Replace DEVICE_MODEL and INSTALLED_OS_VERSION with confirmed values",
-    "Review the actual physical-device video and change the recording requirement to a truthful completion statement",
-    "Confirm supplied prompt/artwork rights against publisher records and disclose any additional protected material",
-    "Recheck completed Notes length; save Notes before sending the reply"
+    "Attach the real recording in App Review or replace the attachment reference with a real accessible video link",
+    "Save the six Notes sections before sending the reply",
+    "Keep the truthful recorded OS; do not claim latest-OS compliance while an update is offered",
+    "Disclose any additional protected material based on actual publisher rights records"
   ],
-  "notesCharacters": 3645,
+  "notesCharacters": 3753,
   "notesCharacterLimit": 4000,
   "accountNotesUpdatedByAgent": false,
   "appleMessageSentByAgent": false,
@@ -57,5 +94,13 @@
   "appleApprovalVerified": false,
   "runtimeChanges": false,
   "newBinaryRequiredByThisDocumentationChange": false,
-  "contentAssessment": "Existing private-mode content and hash-bound assessment unchanged; this packet does not certify content-policy suitability or intellectual-property ownership."
+  "contentAssessment": "Existing private-mode content and hash-bound assessment unchanged; this packet does not certify content-policy suitability or intellectual-property ownership.",
+  "notesFile": "review-notes-with-video.txt",
+  "replyFile": "reply-after-attachment.txt",
+  "historicalTemplates": [
+    "review-notes-template.txt",
+    "reply-template.txt"
+  ],
+  "textCopyReady": true,
+  "allAppleReviewConditionsVerified": false
 }

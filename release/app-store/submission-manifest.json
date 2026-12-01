@@ -11,8 +11,13 @@
   "publicationAuthorizedByUser": true,
   "publicationRequest": "Publisher explicitly requested publishing the premium update, then reported the new TestFlight candidate as 0.1.0 (4) on 2026-11-27.",
   "nativeCoreChecks": {
-    "source": "No new physical-device report for build 4",
-    "status": "Not independently verified for premium update"
+    "source": "Publisher MOV; TestFlight 0.1.0 (4) visible, sampled core iPhone flow reviewed",
+    "status": "Limited recorded-flow evidence; complete native device/SDK QA not verified",
+    "installedOsReportedByPublisher": "18.7.8",
+    "softwareUpdateAvailable": true,
+    "latestOsRequirementMet": false,
+    "deviceModel": null,
+    "videoEvidenceFile": "review-2.1-2026-12-01/evidence.json"
   },
   "candidateStatusFromUserScreenshot": "App Store Connect rejection screenshot confirms iOS App 1.0 uses binary 0.1.0 (4), rejected under 2.1.0; full message requests additional review information and a physical-device video.",
   "distributionVersionBuildConfirmation": "Verified from the publisher screenshot: listing iOS App 1.0, selected binary 0.1.0 (4). The review message does not identify this version difference as a rejection cause.",
@@ -26,8 +31,8 @@
       "sha256": "6e688960fd3441cbfa60a8adc10e3ab0dfcb0846b7f504dd15b101b3b05452f0"
     },
     "README_TR.md": {
-      "bytes": 5648,
-      "sha256": "5f0eb1e70bff4e76d229a5a97e26f11a095f165aeee0507a71505e52ef6468a0"
+      "bytes": 5995,
+      "sha256": "2eb94449e8cf4301157f829e98f480137f8936c3f02f7f11ecc96c90ce7a7058"
     },
     "en-US/description.txt": {
       "bytes": 1597,
@@ -38,8 +43,8 @@
       "sha256": "1627d6a80fe5d35f80268effe4981b5113b49485d1c57d5cad0117045a6b209a"
     },
     "en-US/metadata-manifest.json": {
-      "bytes": 4841,
-      "sha256": "d9422e69adf12bde0f187bbbc83ef89bf7edf432e17ed9050eaaef38f09dc0e5"
+      "bytes": 5136,
+      "sha256": "de9a442baf5252651b3c1a10362ae40c503d85579fbd75bbb44e53d287de40d3"
     },
     "en-US/name.txt": {
       "bytes": 23,
@@ -70,12 +75,12 @@
       "sha256": "88ce13fab1e4b58c8ecbbfb51dca864c6a70136b75d3c1500d177d88e2bb1107"
     },
     "review-2.1-2026-12-01/README_TR.md": {
-      "bytes": 7716,
-      "sha256": "c5f218e27f7cef95a50ad5e13a10d1b1d822a87fa3c7fa29d8d84fca290bd4f6"
+      "bytes": 8388,
+      "sha256": "a9c3ff7cb3b0993bb2ee504f0c1145066014a4a276a49b87df68a4c0ce90ff1f"
     },
     "review-2.1-2026-12-01/evidence.json": {
-      "bytes": 2622,
-      "sha256": "a2a46ea25eaebe7e9c8656284cad8d26f27ca6e8439023eeaaab2ea5ef4fcebb"
+      "bytes": 4648,
+      "sha256": "444cda6335cc37c68ea8a6f44b04f64d0be2c6762c5316c08eaa5c6171d346ac"
     },
     "review-2.1-2026-12-01/reply-template.txt": {
       "bytes": 801,
@@ -84,6 +89,22 @@
     "review-2.1-2026-12-01/review-notes-template.txt": {
       "bytes": 3645,
       "sha256": "94cfbbb869067d7291e196ef736830f81d1c7e313c69eae75a25b53e7aed941b"
+    },
+    "review-2.1-2026-12-01/SUBMIT_WITH_VIDEO_TR.md": {
+      "bytes": 3365,
+      "sha256": "b52624ea6356bf98a2f9bad0a9c8332ec54b16e0c4d874f5d50d25b566ad37a8"
+    },
+    "review-2.1-2026-12-01/VIDEO_REVIEW_TR.md": {
+      "bytes": 4817,
+      "sha256": "d3ad647b06a4b2b91e6e30e7cc58774900996633b652760d99ec4f3a7cd60380"
+    },
+    "review-2.1-2026-12-01/reply-after-attachment.txt": {
+      "bytes": 793,
+      "sha256": "90e7ac1a5bd6919609d1c4111ac35ff4519481ded7a37d59bf33b526c78e5ad5"
+    },
+    "review-2.1-2026-12-01/review-notes-with-video.txt": {
+      "bytes": 3753,
+      "sha256": "751beb117ac2d9411c0ea7960288a5c504bdad16d9db5dbe229145ec907512cf"
     }
   },
   "previousSignedCandidate": {
@@ -178,10 +199,17 @@
   },
   "reviewInformationResponse": {
     "directory": "review-2.1-2026-12-01",
-    "status": "draft-awaiting-physical-device-recording",
-    "physicalVideoProvided": false,
-    "copyReady": false,
+    "status": "text-prepared-with-video-and-disclosed-os-gap",
+    "physicalVideoProvided": true,
+    "copyReady": true,
     "accountChangesPerformedByAgent": false,
-    "evidenceFile": "review-2.1-2026-12-01/evidence.json"
+    "evidenceFile": "review-2.1-2026-12-01/evidence.json",
+    "allAppleReviewConditionsVerified": false,
+    "recordedOs": "18.7.8",
+    "softwareUpdateAvailable": true,
+    "latestOsRequirementMet": false,
+    "notesFile": "review-2.1-2026-12-01/review-notes-with-video.txt",
+    "replyFile": "review-2.1-2026-12-01/reply-after-attachment.txt",
+    "videoUploadToApplePerformedByAgent": false
   }
 }

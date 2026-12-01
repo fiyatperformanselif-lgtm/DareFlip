@@ -4,7 +4,7 @@ Kullanıcı mevcut içerikle yayına geçilmesini açıkça istedi. İçerik kal
 
 ## Gönderilecek aday: 0.1.0 (4)
 
-**1 Aralık 2026 güncellemesi:** Apple görüntüsünde **iOS App 1.0 / binary 0.1.0 (4)** başvurusu **Rejected**. Ret mesajı **Guideline 2.1 - Information Needed - New App Submission**; gerçek cihaz videosu ve altı açıklama isteniyor. Güncel adımlar ve İngilizce taslaklar [2.1 yanıt paketinde](review-2.1-2026-12-01/README_TR.md). Video/cihaz bilgileri henüz tamamlanmadı. Aşağıdaki ilk gönderim kaydı tarihsel bağlamdır; Notes için eski genel dosya yerine tamamlanmış yeni altı maddelik yanıt kullanılmalı.
+**1 Aralık 2026 güncellemesi:** Apple görüntüsünde **iOS App 1.0 / binary 0.1.0 (4)** başvurusu **Rejected**. Ret mesajı **Guideline 2.1 - Information Needed - New App Submission**; gerçek cihaz videosu ve altı açıklama isteniyor. Kullanıcının yaklaşık 1:27'lik ekran kaydı incelendi; TestFlight build 4 ve ana oyun akışı görünüyor. Kullanıcı **iOS 18.7.8** kurulu olduğunu ve güncelleme sunulduğunu doğruladı; mevcut sürümü yeterli gördüğünü belirtti. [Güncel video ekleme/Notes adımları](review-2.1-2026-12-01/SUBMIT_WITH_VIDEO_TR.md) ve İngilizce metinler gerçek OS bilgisiyle tamamlandı. Apple'ın güncel OS koşulu karşılanmış sayılmadı; dosya ekleme/Notes/yeniden gönderim hesapta yapılmalı. Aşağıdaki ilk gönderim kaydı tarihsel bağlamdır; eski genel Notes yerine yeni `review-notes-with-video.txt` kullanılmalı.
 
 Kullanıcı 27 Kasım 2026 tarihinde yeni tasarım build'inin TestFlight'a yüklendiğini ve sürüm/build bilgisinin **0.1.0 (4)** olduğunu bildirdi; bu adayla yayına geçilmesini istedi. Önceki **0.1.0 (3)** eski tasarımın tarihsel kaydıdır.
 

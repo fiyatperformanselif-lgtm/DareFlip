@@ -1,0 +1,11 @@
+Hello App Review,
+
+Thank you for the guidance under Guideline 2.1.
+
+Please see the screen recording attached to this response, recorded on an iPhone running iOS 18.7.8. It shows DareFlip launching from TestFlight, where 0.1.0 (4) is visible, followed by Party gameplay, the Flirty 18+ setup and separate confirmations, card skipping, pause/resume, saving a card, the Saved and Packs tabs, and Settings.
+
+We have added the six requested explanations to App Review Information > Notes. No reviewer account, credentials or sample files are required. The notes describe the private adult-partner mode, optional rewarded-ad bonus, external services and language/regional differences. The video shows the Afterglow offer, not a completed rewarded-ad unlock.
+
+Thank you,
+IzarGames
+info@izargames.com

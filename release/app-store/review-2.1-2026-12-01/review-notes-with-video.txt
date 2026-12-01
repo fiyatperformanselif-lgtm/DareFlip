@@ -1,0 +1,25 @@
+DareFlip - response to Guideline 2.1, Information Needed
+Submitted item: iOS App 1.0; binary 0.1.0 (4).
+
+1. Screen recording
+Please see the attached screen recording (approximately 1 min 27 sec), recorded on an iPhone running iOS 18.7.8. It shows launch from TestFlight with 0.1.0 (4) visible, Party and Flirty 18+ setup/gameplay, skipping, pause/resume, saving a card, Saved/Packs and Settings. It shows the Afterglow offer, not a completed rewarded-ad unlock.
+
+2. Purpose and audience
+DareFlip is an in-person Truth or Dare game for friends and partners. Its ready-to-use prompts and optional challenges help people start conversations without inventing questions. Modes are Couples, Party, Deep Talk, Crazy Fun, Random and Flirty 18+. Flirty is private intimate play for exactly two consenting adults and includes sexual prompts and descriptions of sexual activities. Random excludes that deck. Cards can be skipped without a penalty and play stopped at any time.
+
+3. Setup and main features
+Open Play > Party, enter two distinct names and a gender option for each (Prefer not to say is available). Choose Easy > Start the game. Spin the bottle, choose Truth or Dare, and reveal the card. Use Skip freely or Next turn; save with the heart and view under Saved. Take a break opens pause controls; Continue your game restores the session. Share card exports a local image; the system share sheet is not demonstrated in this recording.
+For Flirty 18+, start a new two-adult-partner game; each must complete a separate age/participation confirmation. Reviewers and users see the same content, with no reviewer-only unlock or remote switch. Saved games/favorites may retain older bundled editions.
+There are no accounts, registration, login or account deletion. Names and game state stay on the device; Settings > Reset local data clears local game data. There is no public user-content feed, chat or user-upload service, so content-reporting/blocking flows do not apply. There are no in-app purchases, subscriptions or paid features. Packs > Afterglow offers an optional rewarded-ad bonus: it unlocks only after the earned-reward callback. An unavailable or declined ad does not block the free core game.
+
+4. External services and integrations
+Game text is bundled and gameplay works offline. Google AdMob/Google Mobile Ads and Google UMP provide optional ads and privacy choices. SDK initialization/ad requests are gated on UMP canRequestAds; requests are nonpersonalized and ads excluded from private/sensitive contexts. Availability depends on consent, network and inventory. Capacitor integrates app lifecycle, haptics, filesystem and the system share sheet. React/Capacitor are application frameworks. No remote game backend, authentication provider, payment processor or runtime AI service is used. IzarGames hosts public support/privacy pages.
+
+5. Regional and language differences
+The same bundled core catalog is used wherever the app is distributed, with no code-based regional content unlocks. English and Turkish UI/cards are complete; other languages have disclosed partial UI/English card fallback. Ad availability and privacy/consent flows can vary by region, device and network. These differences do not prevent core offline play.
+
+6. Regulated services and third-party material
+The app is an entertainment game and provides no regulated financial, medical or gambling service. It does not offer a third-party film, music, news or other licensed media catalog or user media uploads. Its game prompts are bundled text. Google advertising SDKs and open-source software are the third-party technical components described above.
+
+Publisher: IzarGames; support: info@izargames.com
+Privacy: https://dareflip.izargames.com/dareflip/privacy.html
