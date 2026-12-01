@@ -4,6 +4,8 @@ Kullanıcı mevcut içerikle yayına geçilmesini açıkça istedi. İçerik kal
 
 ## Gönderilecek aday: 0.1.0 (4)
 
+**1 Aralık 2026 güncellemesi:** Apple görüntüsünde **iOS App 1.0 / binary 0.1.0 (4)** başvurusu **Rejected**. Ret mesajı **Guideline 2.1 - Information Needed - New App Submission**; gerçek cihaz videosu ve altı açıklama isteniyor. Güncel adımlar ve İngilizce taslaklar [2.1 yanıt paketinde](review-2.1-2026-12-01/README_TR.md). Video/cihaz bilgileri henüz tamamlanmadı. Aşağıdaki ilk gönderim kaydı tarihsel bağlamdır; Notes için eski genel dosya yerine tamamlanmış yeni altı maddelik yanıt kullanılmalı.
+
 Kullanıcı 27 Kasım 2026 tarihinde yeni tasarım build'inin TestFlight'a yüklendiğini ve sürüm/build bilgisinin **0.1.0 (4)** olduğunu bildirdi; bu adayla yayına geçilmesini istedi. Önceki **0.1.0 (3)** eski tasarımın tarihsel kaydıdır.
 
 - Sürüm: `0.1.0`
@@ -18,7 +20,7 @@ Ekrandaki `1.0` taslağı için [ilk alan eşlemesi](FIELD_ERRORS_TR.md); sonrak
 
 ## Distribution ve gönderim
 
-1. [App Store Connect → DareFlip](https://appstoreconnect.apple.com/apps/6838894449/distribution) → **Distribution → 0.1.0** ekranında Build alanından **4** numaralı adayı seçin.
+1. [App Store Connect → DareFlip](https://appstoreconnect.apple.com/apps/6838894449/distribution) → **Distribution → iOS App 1.0** ekranındaki mevcut öğe, ret görüntüsüne göre **0.1.0 (4)** binary'sini kullanıyor. Yeni bir kod düzeltmesi yoksa yalnızca bu bilgi talebi için sürüm/build değiştirmeyi varsaymayın.
 2. **Version Release** alanında **Automatically release this version** seçin ve kaydedin. Yayın, Apple onayından sonra gerçekleşir.
 3. **Add for Review → Submit for Review** akışını tamamlayın. Panel eksik zorunlu alan bildirirse gerçek hata listesine göre tamamlayın; bu paket bu alanların hesapta dolu olduğunu iddia etmez.
 

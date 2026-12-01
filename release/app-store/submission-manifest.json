@@ -14,8 +14,8 @@
     "source": "No new physical-device report for build 4",
     "status": "Not independently verified for premium update"
   },
-  "candidateStatusFromUserScreenshot": "New candidate is a text report, not a screenshot: publisher says 0.1.0 (4) is uploaded to TestFlight; exact processing/review status not independently inspected.",
-  "distributionVersionBuildConfirmation": "Latest screenshot still shows draft 1.0; the earlier build-selection error is no longer shown, but selected build is not visible. Intended candidate remains publisher-reported 0.1.0 (4); inspect actual selection before changing the draft.",
+  "candidateStatusFromUserScreenshot": "App Store Connect rejection screenshot confirms iOS App 1.0 uses binary 0.1.0 (4), rejected under 2.1.0; full message requests additional review information and a physical-device video.",
+  "distributionVersionBuildConfirmation": "Verified from the publisher screenshot: listing iOS App 1.0, selected binary 0.1.0 (4). The review message does not identify this version difference as a rejection cause.",
   "releasePreference": "Automatic release after Apple approval matches the explicit user publication request; not set in account by this agent.",
   "accountSubmissionPerformedByAgent": false,
   "appleApprovalVerified": false,
@@ -26,8 +26,8 @@
       "sha256": "6e688960fd3441cbfa60a8adc10e3ab0dfcb0846b7f504dd15b101b3b05452f0"
     },
     "README_TR.md": {
-      "bytes": 4965,
-      "sha256": "f6f73d5cbad195f49e355ec34edc7be3cd358b9f17580190fcd3a4857dff350f"
+      "bytes": 5648,
+      "sha256": "5f0eb1e70bff4e76d229a5a97e26f11a095f165aeee0507a71505e52ef6468a0"
     },
     "en-US/description.txt": {
       "bytes": 1597,
@@ -38,8 +38,8 @@
       "sha256": "1627d6a80fe5d35f80268effe4981b5113b49485d1c57d5cad0117045a6b209a"
     },
     "en-US/metadata-manifest.json": {
-      "bytes": 4597,
-      "sha256": "82620ae23a0830b20837a5e039e8027d891714fed542696a0f72ae1cc8d892e8"
+      "bytes": 4841,
+      "sha256": "d9422e69adf12bde0f187bbbc83ef89bf7edf432e17ed9050eaaef38f09dc0e5"
     },
     "en-US/name.txt": {
       "bytes": 23,
@@ -68,6 +68,22 @@
     "PRIVACY_START_TR.md": {
       "bytes": 3547,
       "sha256": "88ce13fab1e4b58c8ecbbfb51dca864c6a70136b75d3c1500d177d88e2bb1107"
+    },
+    "review-2.1-2026-12-01/README_TR.md": {
+      "bytes": 7716,
+      "sha256": "c5f218e27f7cef95a50ad5e13a10d1b1d822a87fa3c7fa29d8d84fca290bd4f6"
+    },
+    "review-2.1-2026-12-01/evidence.json": {
+      "bytes": 2622,
+      "sha256": "a2a46ea25eaebe7e9c8656284cad8d26f27ca6e8439023eeaaab2ea5ef4fcebb"
+    },
+    "review-2.1-2026-12-01/reply-template.txt": {
+      "bytes": 801,
+      "sha256": "2d6b950928b81b6cb941d3fe492d6dc8eb804ecc93229e29ca380cfe380bfe66"
+    },
+    "review-2.1-2026-12-01/review-notes-template.txt": {
+      "bytes": 3645,
+      "sha256": "94cfbbb869067d7291e196ef736830f81d1c7e313c69eae75a25b53e7aed941b"
     }
   },
   "previousSignedCandidate": {
@@ -96,15 +112,21 @@
   },
   "latestDistributionScreenshot": {
     "version": "1.0",
-    "status": "Prepare for Submission",
+    "status": "Rejected",
+    "selectedBuildVerified": true,
+    "binaryVersion": "0.1.0",
+    "build": "4",
     "reviewSubmissionBlocked": true,
-    "selectedBuildVerified": false,
-    "missingFields": [
-      "App Privacy practices entered/published by Admin",
-      "Privacy Policy URL in App Privacy",
-      "13-inch iPad screenshot",
-      "iPhone with Dynamic Island (medium display) screenshot"
-    ]
+    "messageTitle": "Guideline 2.1 - Information Needed - New App Submission",
+    "requiredReviewInformation": [
+      "Physical-device screen recording on latest operating system, beginning with app launch and showing typical flow; account, UGC and paid flows if present",
+      "Purpose, target audience, problem solved and value",
+      "Setup and main-feature access, including credentials/sample files if needed",
+      "External services, tools or platforms",
+      "Regional differences or consistent behavior",
+      "Regulated-service/protected-third-party-material documentation if applicable"
+    ],
+    "evidenceDate": "2026-12-01"
   },
   "previousDistributionScreenshot": {
     "version": "1.0",
@@ -140,5 +162,26 @@
     "browserReferencesAreNative": false,
     "slotAcceptanceVerified": false,
     "accountPrivacyPublishedVerified": false
+  },
+  "lastUpdatedDate": "2026-12-01",
+  "preRejectionDistributionScreenshot": {
+    "version": "1.0",
+    "status": "Prepare for Submission",
+    "reviewSubmissionBlocked": true,
+    "selectedBuildVerified": false,
+    "missingFields": [
+      "App Privacy practices entered/published by Admin",
+      "Privacy Policy URL in App Privacy",
+      "13-inch iPad screenshot",
+      "iPhone with Dynamic Island (medium display) screenshot"
+    ]
+  },
+  "reviewInformationResponse": {
+    "directory": "review-2.1-2026-12-01",
+    "status": "draft-awaiting-physical-device-recording",
+    "physicalVideoProvided": false,
+    "copyReady": false,
+    "accountChangesPerformedByAgent": false,
+    "evidenceFile": "review-2.1-2026-12-01/evidence.json"
   }
 }

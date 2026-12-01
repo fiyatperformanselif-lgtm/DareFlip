@@ -74,11 +74,11 @@
   "candidateEvidence": {
     "version": "0.1.0",
     "build": "4",
-    "source": "Publisher text report on 2026-11-27: the new premium build is uploaded to TestFlight. Account, signed IPA and build status not independently inspected.",
+    "source": "Publisher App Store Connect rejection screenshot supplied on 2026-12-01 confirms selected binary 0.1.0 (4); signed IPA/source still not inspected.",
     "expectedApplicationSourceCommit": "979d6b36bd5b6198606d90250d5d16cd98dcca68",
     "signedSourceCommitVerified": false,
     "nativeDeviceChecksVerified": false,
-    "distributionDraftFromLatestScreenshot": "1.0 Prepare for Submission; selected build not visible. Latest blockers shown are App Privacy practices, privacy URL, 13-inch iPad screenshot and Dynamic Island medium iPhone screenshot."
+    "distributionDraftFromLatestScreenshot": "iOS App 1.0, Rejected / 2.1.0 Performance: App Completeness. Full message requests physical-device video and six Notes items."
   },
   "disclosures": {
     "privateMode": "Description explicitly identifies sexual prompts/tasks for exactly two consenting adult partners and separate confirmations.",
@@ -91,7 +91,10 @@
     "nameAvailabilityVerified": false,
     "appleApprovalVerified": false,
     "nativeBinaryInspectedByThisTask": false,
-    "screenshotsAndPrivacyAgeExportAnswers": "Outside these metadata files; complete honestly in the publisher account."
+    "screenshotsAndPrivacyAgeExportAnswers": "Outside these metadata files; complete honestly in the publisher account.",
+    "reviewResponseCopyReady": false,
+    "reviewResponseDirectory": "review-2.1-2026-12-01",
+    "reviewNotesScope": "review_notes.txt is the preserved pre-response generic note; use the new six-item response template only after supplying and verifying physical evidence."
   },
   "previousCandidateEvidence": {
     "version": "0.1.0",
@@ -103,5 +106,6 @@
       "resume"
     ],
     "scope": "Historical 0.1.0 (3), before the premium UX update. Listing copy remains reusable; updated application needs a fresh signed build and device checks."
-  }
+  },
+  "lastUpdatedDate": "2026-12-01"
 }

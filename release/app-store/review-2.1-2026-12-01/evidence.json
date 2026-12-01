@@ -1,0 +1,61 @@
+{
+  "schema": "dareflip-app-review-information-response/v1",
+  "preparedDate": "2026-12-01",
+  "status": "draft-awaiting-physical-device-recording",
+  "appleEvidence": {
+    "source": "Two publisher-supplied App Store Connect screenshots, including the full review message",
+    "listingVersion": "1.0",
+    "binaryVersion": "0.1.0",
+    "build": "4",
+    "reviewStatus": "Rejected",
+    "guideline": "2.1.0 Performance: App Completeness",
+    "messageTitle": "Guideline 2.1 - Information Needed - New App Submission",
+    "specificReproducibleDefectDescribed": false,
+    "signedBinarySourceVerified": false
+  },
+  "requestedItems": [
+    "Physical-device screen recording on latest operating system, beginning with app launch and showing typical flow; account, UGC and paid flows if present",
+    "Purpose, target audience, problem solved and value",
+    "Setup and main-feature access, including credentials/sample files if needed",
+    "External services, tools or platforms",
+    "Regional differences or consistent behavior",
+    "Regulated-service/protected-third-party-material documentation if applicable"
+  ],
+  "userDeviceReplies": {
+    "firstReportedOs": "18.7.8",
+    "followupReplyToModelAndUpdateQuestion": "27.2.1",
+    "secondValueInstalledOrAvailable": "unconfirmed",
+    "deviceModel": null,
+    "confirmedInstalledOs": null
+  },
+  "physicalVideo": {
+    "provided": false,
+    "url": null,
+    "physicalCaptureVerified": false,
+    "buildVerified": false,
+    "deviceModel": null,
+    "installedOs": null,
+    "latestOsVerified": false
+  },
+  "physicalQa": {
+    "build4Verified": false,
+    "iPhoneVerified": false,
+    "iPadVerified": false
+  },
+  "requiredBeforeCopy": [
+    "Replace PHYSICAL_DEVICE_VIDEO_URL with the real playable link",
+    "Replace DEVICE_MODEL and INSTALLED_OS_VERSION with confirmed values",
+    "Review the actual physical-device video and change the recording requirement to a truthful completion statement",
+    "Confirm supplied prompt/artwork rights against publisher records and disclose any additional protected material",
+    "Recheck completed Notes length; save Notes before sending the reply"
+  ],
+  "notesCharacters": 3645,
+  "notesCharacterLimit": 4000,
+  "accountNotesUpdatedByAgent": false,
+  "appleMessageSentByAgent": false,
+  "resubmittedByAgent": false,
+  "appleApprovalVerified": false,
+  "runtimeChanges": false,
+  "newBinaryRequiredByThisDocumentationChange": false,
+  "contentAssessment": "Existing private-mode content and hash-bound assessment unchanged; this packet does not certify content-policy suitability or intellectual-property ownership."
+}

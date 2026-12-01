@@ -1,6 +1,10 @@
 # App Review notes draft
 
-These notes describe the current bundled content and selected iOS advertising configuration. The candidate is **0.1.0 (3)** from the publisher's TestFlight screenshot. The publisher reported that name-entry zoom, skipping and resume work on their device and explicitly requested publication with the current content. Device model/OS and independent native SDK tests were not supplied. These notes are prepared for App Store Connect; this agent has not submitted them or received Apple approval. Copy-ready notes are in `release/app-store/en-US/review_notes.txt`.
+The publisher's 1 December 2026 App Store Connect screenshots show **iOS App 1.0**, binary **0.1.0 (4)**, rejected under **2.1.0 Performance: App Completeness**. The full message is **Guideline 2.1 - Information Needed - New App Submission**: Apple requests a physical-device screen recording on the latest OS and six explanatory items in App Review Information > Notes. No specific crash or reproducible defect is described in that message. The listing/binary version difference is visible in the actual submission and is not identified as the rejection cause.
+
+The response templates and physical-device recording instructions are in [the 2.1 response packet](../release/app-store/review-2.1-2026-12-01/README_TR.md). They remain drafts until the actual video URL, device model and installed OS are supplied. The publisher answered `18.7.8`, then `27.2.1` to the update question; the latter's installed/available status is unconfirmed. No physical video, native test pass, resubmission or Apple approval is claimed here. The older `release/app-store/en-US/review_notes.txt` is preserved as the pre-response generic note, not the completed six-item response.
+
+The following source-based notes describe the bundled content and selected iOS advertising configuration. Earlier user-reported name-entry zoom, skip and resume checks refer to historical build 3, not newly verified build 4 behavior.
 
 ## Reviewer access
 
@@ -20,7 +24,7 @@ The store candidate is configured with the publisher's real iOS AdMob app and Ba
 
 Banners are limited to eligible nonsensitive menus. Interstitials appear only at eligible natural breaks after the first five cards, with a minimum 120-second interval. Ads are excluded from private/sensitive contexts. Optional rewarded ads unlock bonus content only after an earned-reward callback; dismissal does not earn a reward. Unavailable ads never prevent core play or skipping.
 
-The publisher's AdMob screenshot shows that application review is still required and the public store listing has not yet been linked. Actual ad delivery, account approval and regional consent-message configuration have not been independently verified here. Google review and Apple review are separate processes.
+An earlier publisher AdMob screenshot showed that application review was still required and the public store listing had not yet been linked. Its present account state, actual ad delivery, approval and regional consent-message configuration have not been independently verified here. Google review and Apple review are separate processes.
 
 ## Publisher contact
 

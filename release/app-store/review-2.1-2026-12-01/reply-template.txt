@@ -1,0 +1,15 @@
+Hello App Review,
+
+Thank you for explaining the additional information required under Guideline 2.1.
+
+For iOS App 1.0, binary 0.1.0 (4), the physical-device demonstration is available here:
+[PHYSICAL_DEVICE_VIDEO_URL]
+Device: [DEVICE_MODEL]; installed OS: [INSTALLED_OS_VERSION].
+
+We have added the six requested items to App Review Information > Notes: the demonstration, purpose and audience, setup and feature instructions, external services, regional/language differences, and the scope of regulated services and third-party material.
+
+No reviewer account or sample files are needed. The notes explicitly describe the private Flirty 18+ mode and the optional rewarded-ad bonus; there are no in-app purchases or publicly distributed user-generated content.
+
+Thank you,
+IzarGames
+info@izargames.com
