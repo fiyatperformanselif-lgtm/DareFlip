@@ -11,13 +11,13 @@
   "publicationAuthorizedByUser": true,
   "publicationRequest": "Publisher explicitly requested publishing the premium update, then reported the new TestFlight candidate as 0.1.0 (4) on 2026-11-27.",
   "nativeCoreChecks": {
-    "source": "Publisher MOV; TestFlight 0.1.0 (4) visible, sampled core iPhone flow reviewed",
+    "source": "New publisher MOV; TestFlight 0.1.0 (4), iPhone 11 / iOS 27.2.1 visible; sampled core flow reviewed",
     "status": "Limited recorded-flow evidence; complete native device/SDK QA not verified",
-    "installedOsReportedByPublisher": "18.7.8",
-    "softwareUpdateAvailable": true,
-    "latestOsRequirementMet": false,
-    "deviceModel": null,
-    "videoEvidenceFile": "review-2.1-2026-12-01/evidence.json"
+    "deviceModel": "iPhone 11",
+    "installedOs": "27.2.1",
+    "deviceOsVisibleInVideo": true,
+    "latestOsIndependentlyVerified": false,
+    "videoEvidenceFile": "review-2.1-2026-12-02/evidence.json"
   },
   "candidateStatusFromUserScreenshot": "App Store Connect rejection screenshot confirms iOS App 1.0 uses binary 0.1.0 (4), rejected under 2.1.0; full message requests additional review information and a physical-device video.",
   "distributionVersionBuildConfirmation": "Verified from the publisher screenshot: listing iOS App 1.0, selected binary 0.1.0 (4). The review message does not identify this version difference as a rejection cause.",
@@ -31,8 +31,8 @@
       "sha256": "6e688960fd3441cbfa60a8adc10e3ab0dfcb0846b7f504dd15b101b3b05452f0"
     },
     "README_TR.md": {
-      "bytes": 5995,
-      "sha256": "2eb94449e8cf4301157f829e98f480137f8936c3f02f7f11ecc96c90ce7a7058"
+      "bytes": 6451,
+      "sha256": "4fff2680dad0b16d9f0f19366b4999999d36073878344ffc79a9880f3266cf06"
     },
     "en-US/description.txt": {
       "bytes": 1597,
@@ -43,8 +43,8 @@
       "sha256": "1627d6a80fe5d35f80268effe4981b5113b49485d1c57d5cad0117045a6b209a"
     },
     "en-US/metadata-manifest.json": {
-      "bytes": 5136,
-      "sha256": "de9a442baf5252651b3c1a10362ae40c503d85579fbd75bbb44e53d287de40d3"
+      "bytes": 5069,
+      "sha256": "0cf8dcd5063d7182943326ff6cf5ba54d68382673c2137d7973745b89c407080"
     },
     "en-US/name.txt": {
       "bytes": 23,
@@ -105,6 +105,26 @@
     "review-2.1-2026-12-01/review-notes-with-video.txt": {
       "bytes": 3753,
       "sha256": "751beb117ac2d9411c0ea7960288a5c504bdad16d9db5dbe229145ec907512cf"
+    },
+    "review-2.1-2026-12-02/README_TR.md": {
+      "bytes": 3662,
+      "sha256": "3b50b7be79fbda393508bc219932b5afc96b4534ecfba29ae1aeb9da8394fc16"
+    },
+    "review-2.1-2026-12-02/VIDEO_REVIEW_TR.md": {
+      "bytes": 3352,
+      "sha256": "401f2039d5e55be39d4b4e41dc766041204d3e62669d14ec5c2b3f07d292e715"
+    },
+    "review-2.1-2026-12-02/evidence.json": {
+      "bytes": 4455,
+      "sha256": "e0590bd71b6e90590b064586659b48b88eb208be9035cbec24209bfd16794bcc"
+    },
+    "review-2.1-2026-12-02/reply-after-attachment.txt": {
+      "bytes": 971,
+      "sha256": "f6386fd8eaa59685723ea67c487d01e6eb22d1ebc33a93f05f433c58ac0831e9"
+    },
+    "review-2.1-2026-12-02/review-notes-with-video.txt": {
+      "bytes": 3810,
+      "sha256": "bcb028cfdf0733d76390b8326e6fb4e8dca19eb4ccbb927e899d9f0e04445a28"
     }
   },
   "previousSignedCandidate": {
@@ -184,7 +204,7 @@
     "slotAcceptanceVerified": false,
     "accountPrivacyPublishedVerified": false
   },
-  "lastUpdatedDate": "2026-12-01",
+  "lastUpdatedDate": "2026-12-02",
   "preRejectionDistributionScreenshot": {
     "version": "1.0",
     "status": "Prepare for Submission",
@@ -198,6 +218,22 @@
     ]
   },
   "reviewInformationResponse": {
+    "directory": "review-2.1-2026-12-02",
+    "status": "text-prepared-with-updated-device-video",
+    "physicalVideoProvided": true,
+    "copyReady": true,
+    "allAppleReviewConditionsVerified": false,
+    "recordedDeviceModel": "iPhone 11",
+    "recordedOs": "27.2.1",
+    "deviceOsVisibleInVideo": true,
+    "latestOsIndependentlyVerified": false,
+    "notesFile": "review-2.1-2026-12-02/review-notes-with-video.txt",
+    "replyFile": "review-2.1-2026-12-02/reply-after-attachment.txt",
+    "evidenceFile": "review-2.1-2026-12-02/evidence.json",
+    "videoUploadToApplePerformedByAgent": false,
+    "accountChangesPerformedByAgent": false
+  },
+  "previousReviewInformationResponse": {
     "directory": "review-2.1-2026-12-01",
     "status": "text-prepared-with-video-and-disclosed-os-gap",
     "physicalVideoProvided": true,
@@ -211,5 +247,14 @@
     "notesFile": "review-2.1-2026-12-01/review-notes-with-video.txt",
     "replyFile": "review-2.1-2026-12-01/reply-after-attachment.txt",
     "videoUploadToApplePerformedByAgent": false
+  },
+  "previousNativeCoreChecks": {
+    "source": "Publisher MOV; TestFlight 0.1.0 (4) visible, sampled core iPhone flow reviewed",
+    "status": "Limited recorded-flow evidence; complete native device/SDK QA not verified",
+    "installedOsReportedByPublisher": "18.7.8",
+    "softwareUpdateAvailable": true,
+    "latestOsRequirementMet": false,
+    "deviceModel": null,
+    "videoEvidenceFile": "review-2.1-2026-12-01/evidence.json"
   }
 }

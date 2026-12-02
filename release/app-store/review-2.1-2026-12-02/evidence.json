@@ -1,0 +1,97 @@
+{
+  "schema": "dareflip-app-review-information-response/v1",
+  "preparedDate": "2026-12-02",
+  "status": "text-prepared-with-updated-device-video",
+  "appleEvidence": {
+    "source": "Two publisher-supplied App Store Connect screenshots, including the full review message",
+    "listingVersion": "1.0",
+    "binaryVersion": "0.1.0",
+    "build": "4",
+    "reviewStatus": "Rejected",
+    "guideline": "2.1.0 Performance: App Completeness",
+    "messageTitle": "Guideline 2.1 - Information Needed - New App Submission",
+    "specificReproducibleDefectDescribed": false,
+    "signedBinarySourceVerified": false
+  },
+  "requestedItems": [
+    "Physical-device screen recording on latest operating system, beginning with app launch and showing typical flow; account, UGC and paid flows if present",
+    "Purpose, target audience, problem solved and value",
+    "Setup and main-feature access, including credentials/sample files if needed",
+    "External services, tools or platforms",
+    "Regional differences or consistent behavior",
+    "Regulated-service/protected-third-party-material documentation if applicable"
+  ],
+  "supersedes": {
+    "directory": "review-2.1-2026-12-01",
+    "recordedOs": "18.7.8",
+    "sourceVideoSha256": "299a59dbc16ebef04f5132bb0d9219f743f87072f08f44a03fb0677ae512221d",
+    "scope": "Historical recording; use the new iPhone 11/iOS 27.2.1 movie and response."
+  },
+  "physicalVideo": {
+    "provided": true,
+    "fileName": "ScreenRecording_12-02-2026 03-05-59_1.mov",
+    "bytes": 11914024,
+    "sha256": "754a489550edc889ea6ca99c2192af86fb34314081cf277996162510846244ee",
+    "durationSeconds": 69.781667,
+    "width": 296,
+    "height": 640,
+    "container": "MOV",
+    "codec": "H.264/AAC",
+    "captureEvidence": "Publisher ReplayKit recording; iPhone Control Center and TestFlight device/version screens visible. No independent hardware access.",
+    "screenRecordingEvidenceReviewed": true,
+    "buildVerified": true,
+    "build": "4",
+    "version": "0.1.0",
+    "deviceModel": "iPhone 11",
+    "installedOs": "27.2.1",
+    "deviceOsEvidence": "Visible in TestFlight Settings near the beginning of this recording",
+    "previousRecordedOsGapSuperseded": true,
+    "latestOsIndependentlyVerified": false,
+    "latestOsRequirementMet": null,
+    "fullDecodePassed": true,
+    "decodeMethod": "Video -enc_time_base 1:600 -fps_mode passthrough; audio decoded separately; exit 0 and empty error logs. Default null output had timing-rounding DTS messages, not treated as a decode corruption.",
+    "videoEditedByAgent": false,
+    "appleAttachmentUploadedByAgent": false,
+    "visualReviewMethod": "True first frame, two-second interval samples, and quarter-second samples from 27 to 39 seconds."
+  },
+  "physicalQa": {
+    "recordedCoreFlowReviewed": true,
+    "observed": [
+      "TestFlight 0.1.0 (4), iPhone 11 / iOS 27.2.1 and app launch",
+      "Party setup, Truth/Dare, skip, favoriting",
+      "Pause menu and exit",
+      "Saved, Packs/Afterglow offer and Settings",
+      "Flirty 18+ setup, separate confirmations and gameplay"
+    ],
+    "notDemonstrated": [
+      "Rewarded ad/bonus completion",
+      "System share sheet",
+      "Pause-to-resume continuation in this new video",
+      "Cold-start restore",
+      "Offline device test",
+      "Physical iPad"
+    ],
+    "fullDeviceMatrixVerified": false,
+    "visibleCrashInSampledFlow": false,
+    "signedSourceCommitVerified": false
+  },
+  "notesFile": "review-notes-with-video.txt",
+  "notesCharacters": 3810,
+  "notesCharacterLimit": 4000,
+  "replyFile": "reply-after-attachment.txt",
+  "textCopyReady": true,
+  "allAppleReviewConditionsVerified": false,
+  "requiredBeforeUse": [
+    "Attach the new movie to App Review or replace the attachment reference with a real accessible video link",
+    "Save the six Notes sections before sending the reply",
+    "Keep the observed iPhone 11/iOS 27.2.1 information; update only if using a different recording",
+    "Disclose any additional protected material based on actual publisher rights records"
+  ],
+  "accountNotesUpdatedByAgent": false,
+  "appleMessageSentByAgent": false,
+  "resubmittedByAgent": false,
+  "appleApprovalVerified": false,
+  "runtimeChanges": false,
+  "newBinaryRequiredByThisDocumentationChange": false,
+  "contentAssessment": "Existing private-mode content and hash-bound assessment unchanged; this packet does not certify content-policy suitability or intellectual-property ownership."
+}

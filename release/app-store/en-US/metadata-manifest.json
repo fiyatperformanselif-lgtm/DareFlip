@@ -93,10 +93,10 @@
     "nativeBinaryInspectedByThisTask": false,
     "screenshotsAndPrivacyAgeExportAnswers": "Outside these metadata files; complete honestly in the publisher account.",
     "reviewResponseCopyReady": true,
-    "reviewResponseDirectory": "review-2.1-2026-12-01",
-    "reviewNotesScope": "review_notes.txt is the historical pre-response note; the attachment-based response is complete text, for use after attaching the video and saving Notes. All review conditions are not certified.",
-    "reviewResponseNotesFile": "review-2.1-2026-12-01/review-notes-with-video.txt",
-    "reviewResponseKnownOsGap": "Publisher confirmed iOS 18.7.8 and an available update; latest-OS requirement is not satisfied. Text explicitly states the recorded OS."
+    "reviewResponseDirectory": "review-2.1-2026-12-02",
+    "reviewNotesScope": "review_notes.txt is the pre-response generic note; use the new 2 December attachment-based response after attaching its video and saving Notes.",
+    "reviewResponseNotesFile": "review-2.1-2026-12-02/review-notes-with-video.txt",
+    "reviewResponseDeviceEvidence": "New video visibly shows iPhone 11 / iOS 27.2.1 and DareFlip 0.1.0 (4). No independent globally-latest-OS assertion."
   },
   "previousCandidateEvidence": {
     "version": "0.1.0",
@@ -109,5 +109,5 @@
     ],
     "scope": "Historical 0.1.0 (3), before the premium UX update. Listing copy remains reusable; updated application needs a fresh signed build and device checks."
   },
-  "lastUpdatedDate": "2026-12-01"
+  "lastUpdatedDate": "2026-12-02"
 }

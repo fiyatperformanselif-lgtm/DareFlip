@@ -1,0 +1,13 @@
+Hello App Review,
+
+Thank you for the guidance under Guideline 2.1.
+
+Please see the new screen recording attached to this response (approximately 1 min 10 sec). The recording shows TestFlight identifying the device as iPhone 11 running iOS 27.2.1 and DareFlip as 0.1.0 (4), followed by the app opening and its normal user flow.
+
+It demonstrates Party setup and Truth/Dare gameplay, card skipping, saving a card and the Saved tab, the pause menu, Packs/Afterglow offer, Settings, and the private Flirty 18+ mode with separate participant confirmations and gameplay. The Afterglow offer is shown; rewarded-ad completion is not demonstrated.
+
+We have added the six requested explanations to App Review Information > Notes, including purpose/audience, access instructions, external services, regional/language differences and regulated-service/third-party-material scope. No reviewer account, credentials or sample files are required.
+
+Thank you,
+IzarGames
+info@izargames.com
