@@ -1,0 +1,20 @@
+{
+  "preparedDate": "2026-12-03",
+  "file": "app-ads.txt",
+  "publisherId": "pub-2587621108337963",
+  "bytes": 59,
+  "sha256": "1c17a959f0bd51a4678c39a71e215d1ccd9bde9c3217d8409104ce1d4399d427",
+  "encoding": "UTF-8 / ASCII; LF; no BOM",
+  "localMode": "0644",
+  "recordEvidence": "Exact record shown in publisher-supplied AdMob verification screenshot; publisher matches Codemagic production iOS configuration",
+  "expectedRootUrlFromConfiguredSite": "https://dareflip.izargames.com/app-ads.txt",
+  "publisherReportedRootResponse": "404",
+  "independentOriginResponseVerified": false,
+  "independentRequestResult": "CONNECT proxy 403; did not reach origin",
+  "actualStoreDeveloperWebsiteVerified": false,
+  "deployedByAgent": false,
+  "googleVerificationPassed": false,
+  "nativeAdvertisingVerified": false,
+  "newBinaryRequired": false,
+  "existingServerRecordsMustBePreserved": true
+}

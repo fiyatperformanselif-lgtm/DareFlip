@@ -1,5 +1,7 @@
 # DareFlip iOS için AdMob kurulumu
 
+**3 Aralık 2026 güncellemesi:** Kullanıcı mağaza bağlantısını ekledi. Yeni AdMob ekranı mağaza bilgilerinin başarıyla güncellendiğini, ancak **app-ads.txt doğrulamasının tamamlanmadığını** gösteriyor. Kullanıcı `https://dareflip.izargames.com/app-ads.txt` adresinde **404** gördüğünü doğruladı. Google'ın istediği yayıncı satırıyla eşleşen indirilebilir kaynak dosyası [release/admob/app-ads.txt](../release/admob/app-ads.txt), Plesk web kökü/yükleme adımları [release/admob/README_TR.md](../release/admob/README_TR.md) içinde. Bu dosya yereldir; sunucuya ajan tarafından yüklenmedi. Aşağıdaki daha eski mağaza-bağlantısı/inceleme kayıtları tarihsel bağlamdır. Dosya doğrulaması, AdMob inceleme onayı veya cihazda reklam gösterildiği anlamına gelmez.
+
 Kullanıcı DareFlip için iOS AdMob uygulamasını ve üç reklam birimini oluşturup kimliklerini ekran görüntüleriyle sağladı. Kimlikler yalnızca `codemagic.yaml` içindeki manuel `ios-app-store` akışına bağlandı. Bu işlem hesap açmaz, reklam gösterimi başlatmaz veya mağaza yayını yapmaz. TestFlight betası resmi Google test kimliklerini kullanmaya devam eder.
 
 Son AdMob ekranında mağaza bağlantısı boş, uygulama onayı **İnceleme gerekli**, uygulama doğrulaması ise **Zorunlu değil** görünüyor. Bunlar ekranın o andaki durumlarıdır; kimliklerin oluşturulması reklam sunma veya mağaza onayı anlamına gelmez. Gizlilik/UMP mesajlarının gerçek hesapta yayımlanması ve cihaz testi ayrıca tamamlanmalıdır.
