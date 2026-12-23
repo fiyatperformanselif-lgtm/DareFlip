@@ -123,10 +123,8 @@ export function checkRelease({
     add(
       "Store compilation requires production NODE_ENV; development mode would silently select test ad inventory.",
     );
-  if (platform !== "ios")
-    add(
-      "This store preparation currently validates iOS only; Android is not certified by an iOS check.",
-    );
+  if (!["ios", "android"].includes(platform))
+    add("Choose a supported store platform: ios or android.");
   if (!["ad-free", "production-ads"].includes(profile))
     add("Choose --profile ad-free or production-ads explicitly.");
   if (!["source", "native"].includes(stage))
@@ -139,13 +137,15 @@ export function checkRelease({
   if (env.VITE_ADMOB_TESTING !== "false")
     add("Set VITE_ADMOB_TESTING=false explicitly for a store build.");
   if (adsEnabled) {
+    const suffix = platform === "android" ? "ANDROID" : "IOS";
+    const appIdName = `ADMOB_${suffix}_APP_ID`;
     if (
-      !/^ca-app-pub-\d{16}~\d{10}$/.test(env.ADMOB_IOS_APP_ID || "") ||
-      env.ADMOB_IOS_APP_ID?.startsWith("ca-app-pub-3940256099942544~")
+      !/^ca-app-pub-\d{16}~\d{10}$/.test(env[appIdName] || "") ||
+      env[appIdName]?.startsWith("ca-app-pub-3940256099942544~")
     )
-      add("ADMOB_IOS_APP_ID: supply the publisher-owned iOS application ID.");
+      add(`${appIdName}: supply the publisher-owned ${platform} application ID.`);
     for (const kind of ["BANNER", "INTERSTITIAL", "REWARDED"]) {
-      const name = `VITE_ADMOB_IOS_${kind}`;
+      const name = `VITE_ADMOB_${suffix}_${kind}`;
       if (
         !/^ca-app-pub-\d{16}\/\d{10}$/.test(env[name] || "") ||
         env[name]?.startsWith("ca-app-pub-3940256099942544/")
@@ -293,5 +293,7 @@ export function checkRelease({
       );
     }
   }
+  if (stage === "native" && platform === "android")
+    add("Verify the signed Android App Bundle and its packaged manifest; the source preflight alone does not certify an Android artifact.");
   return { issues: [...new Set(issues)], warnings: [...new Set(warnings)] };
 }
