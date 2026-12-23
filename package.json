@@ -25,7 +25,8 @@
     "release:ios": "node scripts/prepare-ios-release.mjs",
     "public:build": "node scripts/build-public-pages.mjs",
     "test:release": "node --test scripts/release-checks.test.mjs site/build-public-pages.test.mjs && python3 scripts/ios-ad-profile-tests.py",
-    "test:store-ui": "playwright test -c playwright.release.config.ts"
+    "test:store-ui": "playwright test -c playwright.release.config.ts",
+    "release:android": "node scripts/prepare-android-release.mjs"
   },
   "dependencies": {
     "@capacitor-community/admob": "8.4.2",

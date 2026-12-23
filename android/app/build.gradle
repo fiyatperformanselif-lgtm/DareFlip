@@ -1,5 +1,15 @@
 apply plugin: 'com.android.application'
 
+def dareRelease = gradle.startParameter.taskNames.any { it.toLowerCase().contains('release') }
+def dareVersionCode = System.getenv('ANDROID_VERSION_CODE')
+def dareVersionValid = dareVersionCode != null && dareVersionCode ==~ /[1-9][0-9]*/ && dareVersionCode.toBigInteger() <= 2100000000
+def dareSigningKeys = ['CM_KEYSTORE_PATH', 'CM_KEYSTORE_PASSWORD', 'CM_KEY_ALIAS', 'CM_KEY_PASSWORD']
+def dareAdMobAppId = System.getenv('ADMOB_ANDROID_APP_ID') ?: 'ca-app-pub-3940256099942544~3347511713'
+if (dareRelease && !dareVersionValid) throw new GradleException('Set ANDROID_VERSION_CODE above existing Play builds')
+if (dareRelease && !dareSigningKeys.every { System.getenv(it) }) throw new GradleException('Missing Android upload signing bindings')
+if (dareRelease && !file(System.getenv('CM_KEYSTORE_PATH')).isFile()) throw new GradleException('Upload keystore not found')
+if (dareRelease && (!(dareAdMobAppId ==~ /ca-app-pub-[0-9]{16}~[0-9]{10}/) || dareAdMobAppId.startsWith('ca-app-pub-3940256099942544~'))) throw new GradleException('Set the publisher-owned Android AdMob app ID')
+
 android {
     namespace = "com.dareflip.app"
     compileSdk = rootProject.ext.compileSdkVersion
@@ -7,8 +17,9 @@ android {
         applicationId "com.dareflip.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "0.1.0"
+        versionCode dareVersionValid ? dareVersionCode.toInteger() : 1
+        versionName "1.0"
+        manifestPlaceholders = [admobAppId: dareAdMobAppId]
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -16,8 +27,19 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    signingConfigs {
+        upload {
+            if (dareSigningKeys.every { System.getenv(it) }) {
+                storeFile file(System.getenv('CM_KEYSTORE_PATH'))
+                storePassword System.getenv('CM_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('CM_KEY_ALIAS')
+                keyPassword System.getenv('CM_KEY_PASSWORD')
+            }
+        }
+    }
     buildTypes {
         release {
+            signingConfig signingConfigs.upload
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }

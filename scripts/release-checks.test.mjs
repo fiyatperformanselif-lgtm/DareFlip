@@ -81,6 +81,18 @@ run("iOS ad-free needs no ad IDs or unrelated Android configuration", (f) => {
   assert.deepEqual(result.issues, []);
   assert.ok(result.warnings.some((w) => w.includes("5000")));
 });
+run("Android source uses only the requested Android publisher configuration", (f) => {
+  const env = {...f.env, VITE_ADS_ENABLED: "true",
+    ADMOB_ANDROID_APP_ID: "ca-app-pub-1111111111111111~1111111111",
+    VITE_ADMOB_ANDROID_BANNER: "ca-app-pub-1111111111111111/1111111111",
+    VITE_ADMOB_ANDROID_INTERSTITIAL: "ca-app-pub-1111111111111111/2222222222",
+    VITE_ADMOB_ANDROID_REWARDED: "ca-app-pub-1111111111111111/3333333333",
+    ADMOB_IOS_APP_ID: "unrelated-ios-value"};
+  assert.deepEqual(checkRelease({...f, env, platform: "android", profile: "production-ads"}).issues, []);
+  const invalid = checkRelease({...f, env: {...env, ADMOB_ANDROID_APP_ID: "ca-app-pub-3940256099942544~3347511713"}, platform: "android", profile: "production-ads"});
+  assert(invalid.issues.some(issue => issue.includes("ADMOB_ANDROID_APP_ID")));
+  assert(checkRelease({...f, env, platform: "android", profile: "production-ads", stage: "native"}).issues.some(issue => issue.includes("signed Android App Bundle")));
+});
 run(
   "production iOS configuration is validated without rejecting the old source test plist",
   (f) => {
@@ -127,7 +139,7 @@ run(
     for (const options of [
       { profile: "unknown" },
       { profile: "ad-free", stage: "unknown" },
-      { profile: "ad-free", platform: "android" },
+      { profile: "ad-free", platform: "web" },
       { profile: "ad-free", env: { ...f.env, VITE_ADMOB_TESTING: "true" } },
     ])
       assert.ok(checkRelease({ ...f, ...options }).issues.length);
